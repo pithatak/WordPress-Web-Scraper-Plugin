@@ -1,0 +1,122 @@
+/*сообщенія*/
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.alert-danger {
+    color: #a94442;
+    background-color: #f2dede;
+    border-color: #ebccd1;
+}
+
+.alert-success {
+    color: #3c763d;
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+}
+
+/* сообщенія */
+
+/* кнопки */
+
+.button {
+    background-color: #04AA6D; /* Green */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+}
+
+.button.green {background-color: #04AA6D;} /* Green */
+.button .blue {background-color: #008CBA;} /* Blue */
+.button-red {background-color: #f44336;} /* Red */
+.button-grey {background-color: #e7e7e7; color: black;} /* Gray */
+.button-black {background-color: #555555;} /* Black */
+/* кнопки */
+.product-form {
+    border-radius: 5px;
+    background-color: #E7E9EB;
+    padding: 20px 10px;
+    margin: 10px;
+    float: left;
+    border: 1px solid #ccc!important;
+}
+
+.product-block {
+
+}
+
+.close {
+    position: relative;
+    float: right;
+    top: -12px;
+    width: 20px;
+    opacity: 0.3;
+}
+.close:hover {
+    opacity: 1;
+}
+.close:before, .close:after {
+    position: absolute;
+    left: 20px;
+    content: ' ';
+    height: 20px;
+    width: 2px;
+    background-color: #300;
+}
+.close:before {
+    transform: rotate(45deg);
+}
+.close:after {
+    transform: rotate(-45deg);
+}
+
+/*список мини картинок*/
+.mini-image {
+    max-width: 60px;
+    max-height: 60px;
+}
+.mini-img-list {
+    float: right
+}
+.main-image {
+    float: left;
+    padding: 13px 4px;
+}
+
+img {
+    border: none;
+    max-width: 200px;
+    border-radius: 9px;
+}
+.viewimg {
+    list-style: none;
+    overflow: auto;
+    max-height: 204px;
+    min-height: 204px;
+    min-width: 80px;
+}
+
+/*прібліженіє на велику картінку*/
+.enlarged-image-container {
+    position: absolute;
+    display: none;
+    z-index: 1000;
+    border: 2px solid #ccc;
+    background: #fff;
+    padding: 5px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.enlarged-image {
+    width: 600px; /* Увеличенный размер */
+    height: auto;
+    max-width: none;
+}
